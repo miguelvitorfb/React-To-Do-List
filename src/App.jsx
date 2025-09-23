@@ -16,18 +16,18 @@ function App(){
     localStorage.setItem("tasks", JSON.stringify(tasks))
   },[tasks])
 
-  useEffect(()=>{
-    //Chamar a api
-    async function fetchTasks(){
-      const response = await fetch('https://jsonplaceholder.typicode.com/todos?_limit=5', {
-      method:"GET"
-    })
-     const data = await response.json()
-     setTasks(data)
-    }
-    //Pegar os dados que ela retorna
-    fetchTasks()
-  },[])
+//  useEffect(()=>{
+//    //Chamar a api
+//    async function fetchTasks(){
+//      const response = await fetch('https://jsonplaceholder.typicode.com/todos?_limit=5', {
+//      method:"GET"
+//    })
+//     const data = await response.json()
+//     setTasks(data)
+//    }
+//    //Pegar os dados que ela retorna
+//    fetchTasks()
+//  },[])
 
   function onTaskClick(taskId){
       const newTasks = tasks.map(task =>{
